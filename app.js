@@ -47,3 +47,4 @@ planButtons.forEach((button) => {
 });
 
 showPeriod("monthly");
+  
