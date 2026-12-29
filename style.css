@@ -1,0 +1,203 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f3f5f9;
+  color: #0e1e38;
+  font-family: "Open Sans", Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.sunita-pricing-section {
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 3.5rem 1rem;
+  text-align: center;
+}
+
+.sunita-pricing-title,
+.sunita-pricing-name,
+.sunita-pricing-amount {
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+.sunita-pricing-title {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.6rem, 4vw, 2.2rem);
+  line-height: 1.3;
+}
+
+.sunita-pricing-intro {
+  margin: 0 0 1.5rem;
+  color: #51637d;
+}
+
+.sunita-pricing-toggle {
+  display: inline-flex;
+  gap: 0.25rem;
+  padding: 0.3rem;
+  background: #fff;
+  border: 1px solid #dbe3ef;
+  border-radius: 10px;
+}
+
+.sunita-pricing-period,
+.sunita-pricing-button {
+  font: inherit;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.sunita-pricing-period {
+  padding: 0.45rem 1.4rem;
+  background: transparent;
+  color: #51637d;
+  border: 0;
+}
+
+.sunita-pricing-period.sunita-pricing-active {
+  background: #0e1e38;
+  color: #fff;
+}
+
+.sunita-pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: center;
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+  text-align: left;
+}
+
+.sunita-pricing-card {
+  position: relative;
+  padding: 2.25rem 1.5rem 1.5rem;
+  background: #fff;
+  border: 2px solid #e2e8f1;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(14, 30, 56, 0.06);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.sunita-pricing-card:hover {
+  box-shadow: 0 18px 36px rgba(14, 30, 56, 0.16);
+}
+
+/* Move the card only if the visitor has not asked for less motion */
+
+@media (prefers-reduced-motion: no-preference) {
+  .sunita-pricing-card:hover {
+    transform: translateY(-6px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sunita-pricing-card {
+    transition: none;
+  }
+}
+
+.sunita-pricing-popular {
+  padding-top: 3rem;
+  padding-bottom: 2.25rem;
+  border-color: #1d5cff;
+}
+
+.sunita-pricing-ribbon {
+  position: absolute;
+  top: -0.85rem;
+  left: 1.5rem;
+  margin: 0;
+  padding: 0.15rem 0.9rem;
+  background: #0e1e38;
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  border-radius: 999px;
+}
+
+.sunita-pricing-popular .sunita-pricing-ribbon {
+  background: #1d5cff;
+}
+
+.sunita-pricing-name {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.sunita-pricing-note,
+.sunita-pricing-unit {
+  color: #51637d;
+  font-size: 0.9rem;
+}
+
+.sunita-pricing-note {
+  margin: 0;
+}
+
+.sunita-pricing-amount {
+  margin: 1rem 0;
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+
+.sunita-pricing-unit {
+  font-family: "Open Sans", Arial, sans-serif;
+  font-weight: 400;
+}
+
+.sunita-pricing-features {
+  margin: 0 0 1.5rem;
+  padding: 1rem 0 0 1.2rem;
+  border-top: 1px solid #e2e8f1;
+}
+
+.sunita-pricing-button {
+  width: 100%;
+  padding: 0.7rem;
+  background: #fff;
+  color: #0f3aa8;
+  border: 2px solid #1d5cff;
+  transition: background 0.25s ease;
+}
+
+.sunita-pricing-button:hover {
+  background: #e3ecff;
+}
+
+.sunita-pricing-popular .sunita-pricing-button {
+  background: #1d5cff;
+  color: #fff;
+}
+
+.sunita-pricing-popular .sunita-pricing-button:hover {
+  background: #0f3aa8;
+}
+
+button:focus-visible {
+  outline: 3px solid #1d5cff;
+  outline-offset: 3px;
+}
+
+.sunita-pricing-message {
+  min-height: 1.6rem;
+  margin: 1.5rem 0 0;
+  font-weight: 600;
+}
+
+@media (max-width: 800px) {
+  .sunita-pricing-grid {
+    grid-template-columns: minmax(0, 24rem);
+    justify-content: center;
+  }
+
+  .sunita-pricing-popular {
+    order: -1;
+  }
+}

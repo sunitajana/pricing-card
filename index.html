@@ -1,0 +1,160 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pricing Plans | Sunita Jana</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+
+  <body>
+    <main>
+      <section class="sunita-pricing-section">
+        <h2 class="sunita-pricing-title">Simple plans for every website</h2>
+
+        <p class="sunita-pricing-intro">
+          Pay monthly, or pay yearly and save about 20%.
+        </p>
+
+        <div
+          class="sunita-pricing-toggle"
+          role="group"
+          aria-label="Billing cycle"
+        >
+          <button
+            class="sunita-pricing-period sunita-pricing-active"
+            type="button"
+            data-period="monthly"
+            aria-pressed="true"
+          >
+            Monthly
+          </button>
+
+          <button
+            class="sunita-pricing-period"
+            type="button"
+            data-period="yearly"
+            aria-pressed="false"
+          >
+            Yearly
+          </button>
+        </div>
+
+        <div class="sunita-pricing-grid">
+          <article class="sunita-pricing-card">
+            <h3 class="sunita-pricing-name">Starter</h3>
+            <p class="sunita-pricing-note">
+              For students and personal sites
+            </p>
+
+            <p class="sunita-pricing-amount">
+              &#8377;<span
+                class="sunita-pricing-price"
+                data-monthly="199"
+                data-yearly="1910"
+                >199</span
+              >
+              <span class="sunita-pricing-unit">per month</span>
+            </p>
+
+            <ul class="sunita-pricing-features">
+              <li>1 website</li>
+              <li>5 GB storage</li>
+              <li>Free SSL certificate</li>
+              <li>Basic analytics</li>
+              <li>Email support</li>
+            </ul>
+
+            <button
+              class="sunita-pricing-button"
+              type="button"
+              data-plan="Starter"
+            >
+              Choose Starter
+            </button>
+          </article>
+
+          <article class="sunita-pricing-card sunita-pricing-popular">
+            <p class="sunita-pricing-ribbon">Popular</p>
+
+            <h3 class="sunita-pricing-name">Pro</h3>
+            <p class="sunita-pricing-note">
+              For freelancers with client work
+            </p>
+
+            <p class="sunita-pricing-amount">
+              &#8377;<span
+                class="sunita-pricing-price"
+                data-monthly="599"
+                data-yearly="5750"
+                >599</span
+              >
+              <span class="sunita-pricing-unit">per month</span>
+            </p>
+
+            <ul class="sunita-pricing-features">
+              <li>10 websites</li>
+              <li>50 GB storage</li>
+              <li>Custom domains</li>
+              <li>Advanced analytics</li>
+              <li>Priority email support</li>
+            </ul>
+
+            <button
+              class="sunita-pricing-button"
+              type="button"
+              data-plan="Pro"
+            >
+              Choose Pro
+            </button>
+          </article>
+
+          <article class="sunita-pricing-card">
+            <p class="sunita-pricing-ribbon">Best Value</p>
+
+            <h3 class="sunita-pricing-name">Team</h3>
+            <p class="sunita-pricing-note">
+              For small teams and agencies
+            </p>
+
+            <p class="sunita-pricing-amount">
+              &#8377;<span
+                class="sunita-pricing-price"
+                data-monthly="1299"
+                data-yearly="12470"
+                >1299</span
+              >
+              <span class="sunita-pricing-unit">per month</span>
+            </p>
+
+            <ul class="sunita-pricing-features">
+              <li>Unlimited websites</li>
+              <li>200 GB storage</li>
+              <li>10 team members</li>
+              <li>Daily backups</li>
+              <li>Chat and email support</li>
+            </ul>
+
+            <button
+              class="sunita-pricing-button"
+              type="button"
+              data-plan="Team"
+            >
+              Choose Team
+            </button>
+          </article>
+        </div>
+
+        <p class="sunita-pricing-message" aria-live="polite"></p>
+      </section>
+    </main>
+  </body>
+</html>
